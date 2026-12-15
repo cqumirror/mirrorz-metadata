@@ -355,6 +355,23 @@
     },
     "releases": [
       {
+        "version": "One-KVM Rust 0.3.0（v261208）",
+        "tag": "v261208",
+        "files": [
+          "one-kvm-plugins.zip",
+          "one-kvm_0.3.0_aarch64_generic.apk",
+          "one-kvm_0.3.0_amd64.deb",
+          "one-kvm_0.3.0_amd64.exe",
+          "one-kvm_0.3.0_arm64.deb",
+          "one-kvm_0.3.0_armhf.deb",
+          "one-kvm_0.3.0_arm_cortex-a5_vfpv4.apk",
+          "one-kvm_0.3.0_x86.exe",
+          "one-kvm_0.3.0_x86_64.apk"
+        ],
+        "published_at": "2026-12-08T15:12:37Z",
+        "pre_release": false
+      },
+      {
         "version": "One-KVM Rust 0.2.9（v261101）",
         "tag": "v261101",
         "files": [
@@ -377,23 +394,11 @@
         ],
         "published_at": "2026-10-01T16:19:55Z",
         "pre_release": false
-      },
-      {
-        "version": "One-KVM Rust 0.2.7（v260926）",
-        "tag": "v260926",
-        "files": [
-          "one-kvm_0.2.7_amd64.deb",
-          "one-kvm_0.2.7_amd64.exe",
-          "one-kvm_0.2.7_arm64.deb",
-          "one-kvm_0.2.7_armhf.deb"
-        ],
-        "published_at": "2026-09-26T06:04:22Z",
-        "pre_release": false
       }
     ],
     "latest": {
-      "version": "One-KVM Rust 0.2.9（v261101）",
-      "tag": "v261101"
+      "version": "One-KVM Rust 0.3.0（v261208）",
+      "tag": "v261208"
     }
   },
   "viarotel-org/escrcpy": {
