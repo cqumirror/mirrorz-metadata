@@ -489,20 +489,20 @@
     },
     "releases": [
       {
-        "version": "2026-11-20",
-        "tag": "2026-11-20",
+        "version": "2026-12-16",
+        "tag": "2026-12-16",
         "files": [
-          "msys2-arm64-20261120.exe",
-          "msys2-base-x86_64-20261120.sfx.exe",
-          "msys2-x86_64-20261120.exe"
+          "msys2-arm64-20261216.exe",
+          "msys2-base-x86_64-20261216.sfx.exe",
+          "msys2-x86_64-20261216.exe"
         ],
-        "published_at": "2026-11-20T21:05:36Z",
+        "published_at": "2026-12-16T19:26:31Z",
         "pre_release": false
       }
     ],
     "latest": {
-      "version": "2026-11-20",
-      "tag": "2026-11-20"
+      "version": "2026-12-16",
+      "tag": "2026-12-16"
     }
   },
   "LanRhyme/MicYou": {
