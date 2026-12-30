@@ -58,20 +58,20 @@
     },
     "releases": [
       {
-        "version": "OBS Studio 33.0.3",
-        "tag": "33.0.3",
+        "version": "OBS Studio 33.1.0",
+        "tag": "33.1.0",
         "files": [
-          "OBS-Studio-33.0.3-macOS-Apple.dmg",
-          "OBS-Studio-33.0.3-macOS-Intel.dmg",
-          "OBS-Studio-33.0.3-Windows-x64-Installer.exe"
+          "OBS-Studio-33.1.0-macOS-Apple.dmg",
+          "OBS-Studio-33.1.0-macOS-Intel.dmg",
+          "OBS-Studio-33.1.0-Windows-x64-Installer.exe"
         ],
-        "published_at": "2026-11-22T02:06:35Z",
+        "published_at": "2026-12-29T23:13:14Z",
         "pre_release": false
       }
     ],
     "latest": {
-      "version": "OBS Studio 33.0.3",
-      "tag": "33.0.3"
+      "version": "OBS Studio 33.1.0",
+      "tag": "33.1.0"
     }
   },
   "balena-io/etcher": {
@@ -729,13 +729,13 @@
     },
     "releases": [
       {
-        "version": "v1.6.0",
-        "tag": "v1.6.0",
+        "version": "v1.7.0",
+        "tag": "v1.7.0",
         "files": [
-          "deepin25-amd64.wsl",
-          "deepin25-arm64.wsl"
+          "deepin27-amd64.wsl",
+          "deepin27-arm64.wsl"
         ],
-        "published_at": "2026-04-24T02:56:22Z",
+        "published_at": "2026-12-30T02:14:43Z",
         "pre_release": true
       }
     ],
